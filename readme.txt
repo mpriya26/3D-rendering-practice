@@ -55,16 +55,7 @@ Dramatic lighting
 
 Hansel is faithfully modeled
 
-11. Programming style
 
-Refactored up Lab 5 code for what was needed for this project
-Comments and blocks for gPop / gPush
-
-Base code / Credits
-
-Lab 5 was used as the base
-Some of my code for A1 was borrowed and modified for this project
-Valve's half lambert technique was used to remove a hard line caused by blinn-phong
 
 Song credit:
 
